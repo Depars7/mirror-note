@@ -2,8 +2,8 @@
 import os
 
 TEXT = (
-    "Morning. Coffee's made, your keys are by the door, and yes — "
-    "that hair is doing exactly what you hoped."
+    "Morning. Coffee's made, keys by the door, and yes — that hair "
+    "is doing exactly what you hoped. Go get them."
 )
 
 
